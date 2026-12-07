@@ -17,8 +17,8 @@ Skills for working with [Pony](https://www.ponylang.io) in any LLM coding harnes
 You need Git, Python 3.8 or later, and a filesystem that supports hard links where you install the skills. Your home directory must support SQLite file locking. Clone the repository and run the installer to copy the skills into each detected harness.
 
 ```bash
-git clone https://github.com/ponylang/llm-skills.git
-cd llm-skills
+git clone https://github.com/gInAmOsLaMi/ponylang-ponyc-llm-skills.git
+cd ponylang-ponyc-llm-skills
 python install.py
 ```
 
